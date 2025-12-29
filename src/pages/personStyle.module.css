@@ -1,0 +1,172 @@
+.container{
+  min-height: 100vh;         /* prend toute la hauteur de l'écran */
+  /* display: flex; */
+  flex-direction: column;    /* nav en haut, contenu en dessous */
+  justify-content: center;   /* centre verticalement */
+  background-color: #f9f9f9; /* petit fond clair */
+  text-align: center;
+  padding-top: 30px;
+}
+
+.btnWalleCon {
+  margin: 3px;
+  padding: 10px 14px;
+  border:none;
+  border-radius: 3px;
+  background-color: #fa5e44;
+  color:white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+   }
+
+
+
+nav button {
+  margin: 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 3px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+ button {
+  margin: 3px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 3px;
+  /* color: white; */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+nav button:hover {
+  background-color: #005bcc;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit; /* garde la couleur du bouton */
+}
+
+a{
+  text-decoration: none;
+  color: inherit; /* garde la couleur du bouton */
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 3px;
+  width: 50%;
+  margin: 0 auto; 
+
+}
+
+
+.formGroup {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  text-Transform:"capitalize",
+}
+
+input, select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+.submitBtn {
+  background: #0cc5bc;
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  background: #09b0a7;
+}
+
+.btnUpdat:hover {
+  background:#02ceec;
+}
+
+.btnDelect:hover {
+  background: #de0b40;
+}
+
+.btnRegist:hover {
+  background: #09b0a7;
+}
+
+
+
+.btnRegist{
+  margin: 2px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 3px;
+  background-color: #0cc5bc;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+
+}
+
+.btnUpdat{
+  margin: 2px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 3px;
+  background-color: #02ceec;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+
+}
+
+.btnDelect{
+  margin:2px;
+  padding: 10px 18px;
+  border: none;
+  background-color: #f42a5c;
+  border-radius: 3px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+
+}
+
+.errorText{
+  color: #ff4444;
+  font-size: 12px;
+  margin-top: 2px;
+  display: block;
+  /* white-space: pre-line; */
+  /* flex-direction: column; */
+}
